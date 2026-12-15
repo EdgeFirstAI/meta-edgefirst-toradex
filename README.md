@@ -4,7 +4,7 @@ Toradex integration for the [EdgeFirst Perception Platform](https://github.com/E
 
 | Layer | Collection | Depends on | Series | Boards |
 |-------|------------|------------|--------|--------|
-| `imx/` | `edgefirst-toradex-imx` | `edgefirst-imx`, `edgefirst-imx-freescale` | walnascar | Verdin i.MX 8M Plus and i.MX 95 on Torizon OS |
+| `imx/` | `edgefirst-toradex-imx` | `edgefirst-imx`, `edgefirst-imx-freescale`, `edgefirst-imx-ara2` | walnascar | Verdin i.MX 8M Plus and i.MX 95 on Torizon OS |
 
 Toradex's TI, Qualcomm and Synaptics modules would each get a layer of their own.
 

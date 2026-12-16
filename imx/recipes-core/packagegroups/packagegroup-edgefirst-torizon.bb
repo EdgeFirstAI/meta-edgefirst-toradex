@@ -15,6 +15,7 @@ RDEPENDS:${PN} = " \
     packagegroup-edgefirst \
     packagegroup-edgefirst-npu \
     packagegroup-edgefirst-studio \
+    packagegroup-edgefirst-ara2 \
     edgefirst-ostree-remote \
     v4l-utils \
     weston \
@@ -35,8 +36,6 @@ RDEPENDS:${PN}:append:imxmali = " \
     mali-imx-libgles2 \
     mali-imx-libgbm \
 "
-
-RDEPENDS:${PN}:append:mx95-nxp-bsp = " edgefirst-udev-rules"
 
 # Camera and codec stack, without GStreamer. The i.MX 8M Plus VPU is the Hantro
 # G1/G2 decoder and VC8000E encoder, driven through their libraries and the
